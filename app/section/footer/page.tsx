@@ -226,7 +226,7 @@ export default function PageFooter() {
               >
                 {item.value.map((lien) => {
                   return (
-                    <a key={lien.label} className="py-2 text-[12px] text-gray-300 hover:text-white" href={lien.url}>
+                    <a key={lien.label} className="py-2 text-[12px] text-gray-300 hover:text-white" href="#">
                       {lien.label}
                     </a>
                   );
@@ -238,19 +238,19 @@ export default function PageFooter() {
       </div>
       <div>
         <div className="flex justify-between md:justify-start space-x-4 text-xl">
-           <a href="https://www.tiktok.com/@nissanusa?lang=en"><FaTiktok /></a> 
-            <a href="https://www.instagram.com/nissanusa/"><FaInstagram /></a>
-            <a href="https://www.youtube.com/user/nissanusa/featured"><FaYoutube /></a>
-            <a href="https://twitter.com/NissanUSA"><FaXTwitter /></a>
-            <a href="https://www.facebook.com/nissanusa/"><FaFacebookF /></a>
-            <a href="https://www.pinterest.com/nissanusa/"><FaPinterestP /></a>
+           <a href="#"><FaTiktok /></a> 
+            <a href="#"><FaInstagram /></a>
+            <a href="#"><FaYoutube /></a>
+            <a href="#"><FaXTwitter /></a>
+            <a href="#"><FaFacebookF /></a>
+            <a href="#"><FaPinterestP /></a>
         </div>
       </div>
       <div className="flex flex-col md:flex-row justify-between items-center space-y-4">
         <div className="flex flex-col md:flex-wrap  md:flex-row space-x-2 space-y-4">
             {link_down.map((item, index)=>{ return(
             <div className="flex  space-x-4 text-gray-300 text-[10px]">
-                <a className=" tracking-[2px] whitespace-nowrap" href={item.url}>{item.label}</a>
+                <a className=" tracking-[2px] whitespace-nowrap" href="#">{item.label}</a>
                 <div className="hidden md:block h-5 border-l border-gray-500 "></div>
             </div>
             )})}

@@ -25,7 +25,7 @@ export default function PageVideo() {
         </p>
 
         <a
-          href="https://www.nissanusa.com/vehicles/crossovers-suvs/rogue.html"
+          href="#"
           className="w-42 border  w-25 border-black text-[14px] space-x-4 font-thin rounded-full px-7 py-2 flex items-center bg-white text-black no-underline font-semibold hover:bg-gray-800 hover:text-white transition-colors"
         >
           <span>Learn More</span>

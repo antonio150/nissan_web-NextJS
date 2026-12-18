@@ -27,25 +27,25 @@ export default function Navbar() {
       image: "/img/menu/vehicles/features_vehicles/rogue.webp",
       nom: "Rogue",
       price: "Starting at $29,490",
-      url: "https://www.nissanusa.com/shopping-tools/build-price?models=rogue&modelYear=current-year"
+      url: "#"
     },
     {
       image: "/img/menu/vehicles/features_vehicles/pathfinders.png",
       nom: "Pathfinders",
       price: "Starting at $39,900",
-      url: "https://www.nissanusa.com/shopping-tools/build-price?models=pathfinder&modelYear=current-year"
+      url: "#"
     },
     {
       image: "/img/menu/vehicles/features_vehicles/frontier.png",
       nom: "Frontier",
       price: "Starting at $29,490",
-      url: "https://www.nissanusa.com/shopping-tools/build-price?models=frontier&modelYear=current-year"
+      url: "#"
     },
     {
       image: "/img/menu/vehicles/features_vehicles/sentra.png",
       nom: "Sentra",
       price: "Starting at $29,490*",
-      url: "https://www.nissanusa.com/shopping-tools/build-price?models=sentra&modelYear=current-year"
+      url: "#"
     }
   ];
 
@@ -54,43 +54,43 @@ export default function Navbar() {
       image: "/img/menu/vehicles/crossover_suvs/kicks.webp",
       nom: "Kicks",
       price: "Starting at $22,730",
-      url: "https://www.nissanusa.com/shopping-tools/build-price?models=kicks&modelYear=current-year"
+      url: "#"
     },
     {
       image: "/img/menu/vehicles/crossover_suvs/rogue.webp",
       nom: "Rogue",
       price: "Starting at $29,490",
-      url: "https://www.nissanusa.com/shopping-tools/build-price?models=rogue&modelYear=current-year"
+      url: "#"
     },
     {
       image: "/img/menu/vehicles/crossover_suvs/nissan_leaf.avif",
       nom: "Nissan Leaf",
       price: "Starting at $29,990",
-      url: "https://www.nissanusa.com/shopping-tools/build-price?models=nissan-leaf&modelYear=current-year"
+      url: "#"
     },
     {
       image: "/img/menu/vehicles/crossover_suvs/pathfinder.avif",
       nom: "Pathfinder",
       price: "Starting at $39,900",
-      url: "https://www.nissanusa.com/shopping-tools/build-price?models=pathfinder&modelYear=current-year"
+      url: "#"
     },
     {
       image: "/img/menu/vehicles/crossover_suvs/murano.avif",
       nom: "Murano",
       price: "Starting at $41,670",
-      url: "https://www.nissanusa.com/shopping-tools/build-price?models=murano&modelYear=current-year"
+      url: "#"
     },
     {
       image: "/img/menu/vehicles/crossover_suvs/rogue_plug-in-hybrid.webp",
       nom: "Rogue Plug-In Hybrid",
       price: "Starting at $45,990",
-      url: "https://www.nissanusa.com/shopping-tools/build-price?models=rogue-plug-in-hybrid&modelYear=current-year"
+      url: "#"
     },
     {
       image: "/img/menu/vehicles/crossover_suvs/armada.avif",
       nom: "Armada",
       price: "Starting at $58,840",
-      url: "https://www.nissanusa.com/shopping-tools/build-price?models=armada&modelYear=current-year"
+      url: "#"
     }
   ];
 
@@ -99,7 +99,7 @@ export default function Navbar() {
       image: "/img/menu/vehicles/trucks/frontier.avif",
       nom: "Frontier",
       price: "Starting at $32,150",
-      url: "https://www.nissanusa.com/shopping-tools/build-price?models=frontier&modelYear=current-year"
+      url: "#"
     }
   ];
 
@@ -108,19 +108,19 @@ export default function Navbar() {
       image: "/img/menu/vehicles/cars/versa.avif",
       nom: "Versa",
       price: "Starting at $19,990",
-      url: "https://www.nissanusa.com/shopping-tools/build-price?models=versa&modelYear=current-year"
+      url: "#"
     },
     {
       image: "/img/menu/vehicles/cars/sentra.avif",
       nom: "Sentra",
       price: "Starting at $29,490*",
-      url: "https://www.nissanusa.com/shopping-tools/build-price?models=sentra&modelYear=current-year"
+      url: "#"
     },
     {
       image: "/img/menu/vehicles/cars/altima.avif",
       nom: "Altima",
       price: "Starting at $29,990",
-      url: "https://www.nissanusa.com/shopping-tools/build-price?models=altima&modelYear=current-year"
+      url: "#"
     }
   ];
 
@@ -129,7 +129,7 @@ export default function Navbar() {
       image: "/img/menu/vehicles/sports_cars/nissan_z.avif",
       nom: "Nissan Z",
       price: "Starting at $42,970",
-      url: "https://www.nissanusa.com/shopping-tools/build-price?models=nissan-z&modelYear=current-year"
+      url: "#"
     }
   ];
 
@@ -138,19 +138,19 @@ export default function Navbar() {
       image: "/img/menu/vehicles/future_vehicles/2027_nissan_rogue_hybrid.webp",
       nom: "2027 Nissan Rogue Hybrid",
       comming: "Coming late 2026 [*]",
-      url: "https://www.nissanusa.com/vehicles/future-concept/2027-rogue-hybrid.html"
+      url: "#"
     },
     {
       image: "/img/menu/vehicles/future_vehicles/2027_nissan_z.webp",
       nom: "2027 Nissan Z",
       comming: "Coming Summer 2026 [*]",
-      url: "https://www.nissanusa.com/vehicles/future-concept/2027-new-nissan-z.html"
+      url: "#"
     },
     {
       image: "/img/menu/vehicles/future_vehicles/future_vehicles.webp",
       nom: "Future Vehicles",
       comming: "Coming Summer 2026 [*]",
-      url: "https://www.nissanusa.com/vehicles/future-concept.html"
+      url: "#"
     }
   ];
 
@@ -184,19 +184,19 @@ export default function Navbar() {
       link: [
         {
           label: "Shop New Inventory",
-          url: "https://www.nissanusa.com/shopping-tools/search-inventory"
+          url: "#"
         },
         {
           label: "Shop Pre-Owned",
-          url: "https://www.nissanusa.com/shopping-tools/search-inventory/certified-pre-owned"
+          url: "#"
         },
         {
           label: "Build & Price",
-          url: "https://www.nissanusa.com/shopping-tools/build-price"
+          url: "#"
         },
         {
           label: "Parts & Accessories",
-          url: "https://parts.nissanusa.com/"
+          url: "#"
         }
       ]
     },
@@ -207,23 +207,23 @@ export default function Navbar() {
       link: [
         {
           label: "View offers",
-          url: "https://www.nissanusa.com/shopping-tools/deals-incentives-offers.html"
+          url: "#"
         },
         {
           label: "Financing option",
-          url: "https://www.nissanusa.com/finance.html"
+          url: "#"
         },
         {
           label: "Estimate payments",
-          url: "https://www.nissanusa.com/shopping-tools/lease-finance-payment-calculator"
+          url: "#"
         },
         {
           label: "Estimate Trade-In",
-          url: "https://www.intelliprice.com/intellipricedealer/start.htm?dealerid=970001"
+          url: "#"
         },
         {
           label: "Get credit Score",
-          url: "https://www.intelliprice.com/intellipricedealer/start.htm?dealerid=970200"
+          url: "#"
         }
       ]
     },
@@ -235,15 +235,15 @@ export default function Navbar() {
       link: [
         {
           label: "About Nissan",
-          url: "https://www.nissanusa.com/about.html"
+          url: "#"
         },
         {
           label: "Rogue Rock Creek: Explore true toughness",
-          url: "https://www.nissanusa.com/vehicles/crossovers-suvs/rogue/built-to-endure.html"
+          url: "#"
         },
         {
           label: "Frontier PRO-4X: Explore true strength",
-          url: "https://www.nissanusa.com/vehicles/trucks/frontier/unleash-the-power.html"
+          url: "#"
         }
       ]
     }
@@ -256,7 +256,7 @@ export default function Navbar() {
       description:
         "Discover the striking new crossover design, advanced connected features, and access to a fast-growing charging network you can trust in the All-New 2026 Nissan LEAF®.",
       label: "Explore LEAF",
-      url: "https://www.nissanusa.com/vehicles/electric-cars/leaf.html"
+      url: "#"
     },
     {
       nom: "Going Electric",
@@ -264,7 +264,7 @@ export default function Navbar() {
       description:
         "Discover the striking new crossover design, advanced connected features, and access to a fast-growing charging network you can trust in the All-New 2026 Nissan LEAF®.",
       label: "Explore LEAF",
-      url: "https://www.nissanusa.com/vehicles/going-electric-ev.html"
+      url: "#"
     }
   ];
 
@@ -277,19 +277,19 @@ export default function Navbar() {
       link: [
         {
           label: "Login/Register",
-          url: "https://www.nissanusa.com/mynissan.html"
+          url: "#"
         },
         {
           label: "Experience MyNISSAN",
-          url: "https://www.nissanusa.com/owners/owner-experience.html"
+          url: "#"
         },
         {
           label: "Owners Resources",
-          url: "https://www.nissanusa.com/owners.html"
+          url: "#"
         },
         {
           label: "NissanConnect Services",
-          url: "https://www.nissanusa.com/owners.html"
+          url: "#"
         }
       ]
     },
@@ -300,11 +300,11 @@ export default function Navbar() {
       link: [
         {
           label: "Recalls & Service Info",
-          url: "https://www.nissanusa.com/owners/recalls-vin.html"
+          url: "#"
         },
         {
           label: "Scedules Service",
-          url: "https://www.nissanusa.com/parts-service"
+          url: "#"
         }
       ]
     }
@@ -443,7 +443,7 @@ export default function Navbar() {
         </div>
         <div>
           <a
-            href={vehicle.url}
+            href="#"
             className="text-blue-600 hover:underline text-sm"
           >
             {vehicle.comming ? "Learn more" : "Build"}
@@ -561,7 +561,7 @@ export default function Navbar() {
               className={`border rounded-full px-6 py-3 transition ${showMenu ? "bg-red-900 text-white" : "bg-transparent text-white hover:bg-transparent"}`}
             >
               <Link
-                href="https://www.nissanusa.com/shopping-tools/build-price"
+                href="#"
                 className="transition"
               >
                 Build & Price
@@ -584,7 +584,7 @@ export default function Navbar() {
             <ul className="flex flex-col mt-10 gap-6 px-6 pb-10  text-[12px] text-black ">
               <li>
                 <Link
-                  href="/"
+                  href="#"
                   onClick={() => setOpen(false)}
                   className="flex items-center justify-between"
                 >
@@ -598,7 +598,7 @@ export default function Navbar() {
             <hr className="border-gray-300" />
             <li>
               <Link
-                href="/about"
+                href="#"
                 onClick={() => setOpen(false)}
                 className="flex items-center justify-between"
               >
@@ -612,7 +612,7 @@ export default function Navbar() {
             <hr className="border-gray-300" />
             <li>
               <Link
-                href="/services"
+                href="#"
                 onClick={() => setOpen(false)}
                 className="flex items-center justify-between"
               >
@@ -626,7 +626,7 @@ export default function Navbar() {
             <hr className="border-gray-300"/>
             <li>
               <Link
-                href="/contact"
+                href="#"
                 onClick={() => setOpen(false)}
                 className="flex items-center justify-between"
               >
@@ -640,7 +640,7 @@ export default function Navbar() {
             <hr className="border-gray-300"/>
             <li>
               <Link
-                href="/contact"
+                href="#"
                 onClick={() => setOpen(false)}
                 className="flex items-center justify-between"
               >
@@ -656,7 +656,7 @@ export default function Navbar() {
             className={`border rounded-full w-50 px-6 py-3 transition bg-red-900 text-white`}
             >
               <Link
-                href="https://www.nissanusa.com/shopping-tools/build-price"
+                href="#"
                 className="flex items-center justify-between transition"
               >
                 <span>Build & Price</span>
@@ -743,7 +743,7 @@ export default function Navbar() {
                     {shop_section.link.map((shop_section_link, item) => (
                       <a
                         key={item}
-                        href={shop_section_link.url}
+                        href="#"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="flex items-center gap-4 text-[12px] py-2 px-4 text-black-500 hover:text-black-700"
@@ -787,7 +787,7 @@ export default function Navbar() {
                       {electrified_item.description}
                     </p>
                     <a
-                      href={electrified_item.url}
+                      href="#"
                       className="flex items-start gap-4 text-[12px] py-2 text-black-500 hover:text-black-700"
                     >
                       <span className="font-bold">
@@ -828,7 +828,7 @@ export default function Navbar() {
                       className="flex items-start gap-4 text-[12px] py-2 text-black-500 hover:text-black-700"
                     >
                       <a
-                        href={owner_item_link.url}
+                        href="#"
                         target="_blank"
                         rel="noopener noreferrer"
                       >

@@ -39,7 +39,7 @@ export default function PageConclusion()
                 <p>
                     {item.subtitle} 
                 </p>
-                <a href={item.url} className="flex group items-center space-x-3 w-auto">
+                <a href="#" className="flex group items-center space-x-3 w-auto">
                     <span>{item.label_url} </span> <FaArrowRightLong className="text-md  group-hover:translate-x-2  group-hover:text-red-700" />
                 </a>
             </div>
@@ -49,7 +49,7 @@ export default function PageConclusion()
     </div>
     <div className="bg-gray-100 text-black py-7 space-x-7 flex flex-col md:flex-row items-center justify-center gap-5">
         <span>Find Nissan Safety Recall & Service Campaign information here:</span>
-        <a className="space-x-2 flex items-center rounded-full px-4 py-2 w-auto border border-black" href="https://www.nissanusa.com/recalls-vin.html"><span>Explore </span> <FaArrowUpRightFromSquare /></a>
+        <a className="space-x-2 flex items-center rounded-full px-4 py-2 w-auto border border-black" href=""><span>Explore </span> <FaArrowUpRightFromSquare /></a>
     </div>
 
     </>

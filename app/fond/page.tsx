@@ -78,7 +78,7 @@ export default function HeroSlider() {
             <p className="text-md mb-5 max-w-2xl">
               {slide.description}
             </p>
-            <a href={slide.btn_link} className="flex space-x-2 items-center text-[14px]  hover:bg-black hover:text-white rounded-3xl bg-white text-black px-6 py-2 justify-between transition">
+            <a href="#" className="flex space-x-2 items-center text-[14px]  hover:bg-black hover:text-white rounded-3xl bg-white text-black px-6 py-2 justify-between transition">
               <span>{slide.btn_label}</span>
               <FaArrowRight className="text-md " />
             </a>

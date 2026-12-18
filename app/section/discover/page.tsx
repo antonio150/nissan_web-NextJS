@@ -83,7 +83,7 @@ export default function PageDiscover() {
                     </p>
 
                     <a
-                      href={item.url}
+                      href="#"
                       className="mt-1 flex items-center w-auto space-x-2 text-sm text-white/90"
                     >
                       <span>Learn More</span>{" "}
